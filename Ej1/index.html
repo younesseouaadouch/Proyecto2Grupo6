@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Librería Jakin</title>
+  <link rel="stylesheet" href="./styles/tienda.css" />
+  <link rel="stylesheet" href="./fontawesome-free-7.1.0-web/fontawesome-free-7.1.0-web/css/all.min.css">
+</head>
+
+<body>
+  <div class="principal">
+     <div class="header">
+      <header>
+        <div class="imagen"><img src="./assets/logo/logoJakin.png" alt=""></div>
+        <div class="iconos">
+        <div class="hamburger"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <div class="carrito"><button><i class="fa-solid fa-cart-shopping"></i></div>
+        </div>
+        <!-- <div class="search"><input type="search"></div> -->
+      </header>
+     </div>
+     <div class="seccion">
+     <div class="destacado">
+      <img src="./assets/img/bookshop-5870155.jpg" alt="">
+      <div class="promo"><h1>Semana de la ciencia</h1><br>
+        <p>-20% en divulgacion y ensayo</p>
+        <button>Ver oferta</button>
+      </div>
+     </div>
+     </div>
+  </div>
+
+  <script>
+    const burger = document.querySelector('.hamburger');
+    const search = document.querySelector('.search');
+    burger.addEventListener('click', () => {
+      search.classList.toggle('visible');
+      document.querySelector('header').classList.toggle('open');
+    });
+  </script>
+</body>
+
+</html>
